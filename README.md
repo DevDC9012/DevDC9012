@@ -11,6 +11,36 @@
 </a>
 <img src="https://komarev.com/ghpvc/?username=DevDC9012&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS" alt="Profile views" />
 
+## `01 // WHO AM I?`
+
+```bash
+┌──(DevDC9012㉿github)-[~]
+└─$ whoami
+
+Computer Science Student
+Aspiring Software Developer
+Curious Developer | Lifelong Learner
+```
+
+Hey there! 👋
+
+I'm a Computer Science student exploring the world of software development.
+
+I enjoy learning how things work, experimenting with technologies, and turning ideas into practical projects.
+
+I'm currently working on strengthening my programming fundamentals and developing the skills needed to become a better software engineer.
+
+- 🎓 Computer Science Student
+- 💻 Interested in software development
+- 🐍 Currently exploring Python
+- 🔧 Learning Git and GitHub
+- 🚀 Building projects and improving every day
+- 🎯 Goal: Become a skilled developer and land an internship
+
+**My mindset:** Build. Break. Learn. Repeat.
+
+---
+
 </div>
 
 ---
