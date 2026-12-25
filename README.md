@@ -22,13 +22,15 @@ Aspiring Software Developer
 Curious Developer | Lifelong Learner
 ```
 
+ <div align="left">
+
 Hey there! 👋
 
 I'm a Computer Science student exploring the world of software development.
 
 I enjoy learning how things work, experimenting with technologies, and turning ideas into practical projects.
 
-I'm currently working on strengthening my programming fundamentals and developing the skills needed to become a better software engineer.
+I'm currently strengthening my programming fundamentals and developing the skills needed to become a better software engineer.
 
 - 🎓 Computer Science Student
 - 💻 Interested in software development
@@ -37,10 +39,13 @@ I'm currently working on strengthening my programming fundamentals and developin
 - 🚀 Building projects and improving every day
 - 🎯 Goal: Become a skilled developer and land an internship
 
+</div>
+
+<div align="center">
+
 **My mindset:** Build. Break. Learn. Repeat.
 
----
-
+</div>
 </div>
 
 ---
