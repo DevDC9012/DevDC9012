@@ -1,198 +1,182 @@
-&#x20;\<!-- README.md -->
+&#x20;\<div align="center">
 
-\<div align="center">
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064E3B,100:020617&height=200&section=header&text=DevDC9012&fontSize=65&fontColor=39FF14&fontAlignY=38&desc=CODE%20%7C%20CREATE%20%7C%20REPEAT&descSize=18&descAlignY=60&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:064E3B,100:020617\&height=200\&section=header\&text=DevDC9012\&fontSize=65\&fontColor=39FF14\&fontAlignY=38\&desc=CODE%20%7C%20CREATE%20%7C%20REPEAT\&descSize=18\&descAlignY=60\&animation=fadeIn)" width="100%" />
 
-\<!-- Animated typing introduction -->
-
-\<a href="[https://git.io/typing-svg](https://git.io/typing-svg)">   \<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=28&duration=2500&pause=900&color=39FF14&center=true&vCenter=true&width=700&lines=Hey%2C+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=28\&duration=2500\&pause=900\&color=39FF14\&center=true\&vCenter=true\&width=700\&lines=Hey%2C+I)'m+DevDC9012+%F0%9F%91%8B;Computer+Science+Student+%F0%9F%8E%93;Aspiring+Software+Developer+%F0%9F%92%BB;Building.+Learning.+Experimenting.;Turning+Ideas+Into+Code+%E2%9A%A1" alt="Typing SVG" /> \</a>
+\<img src="[https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&duration=2500&pause=800&color=39FF14&center=true&vCenter=true&width=700&lines=Hello+World!+I](https://readme-typing-svg.demolab.com?font=Fira+Code\&weight=600\&size=22\&duration=2500\&pause=800\&color=39FF14\&center=true\&vCenter=true\&width=700\&lines=Hello+World!+I)'m+DevDC9012;Computer+Science+Student;Aspiring+Software+Developer;Learning+by+Building;Turning+Ideas+Into+Code" alt="Typing introduction" />
 
 \<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=blur&height=120&color=0:0D1117,50:003B24,100:0D1117&text=CODE.%20CREATE.%20REPEAT.&fontColor=39FF14&fontSize=30&fontAlignY=55&animation=fadeIn](https://capsule-render.vercel.app/api?type=blur\&height=120\&color=0:0D1117,50:003B24,100:0D1117\&text=CODE.%20CREATE.%20REPEAT.\&fontColor=39FF14\&fontSize=30\&fontAlignY=55\&animation=fadeIn)" width="100%" />
-
-\<br/>
-
-
-\
-
+\<a href="[https://github.com/DevDC9012](https://github.com/DevDC9012)">
+\<img src="[https://img.shields.io/badge/GitHub-DevDC9012-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-DevDC9012-181717?style=for-the-badge\&logo=github)" />
+\</a>
+\<img src="[https://komarev.com/ghpvc/?username=DevDC9012&style=for-the-badge&color=39FF14&label=PROFILE+VIEWS](https://komarev.com/ghpvc/?username=DevDC9012\&style=for-the-badge\&color=39FF14\&label=PROFILE+VIEWS)" />
 
 \</div>
 
 ---
 
-## `whoami` 🖥️
+## `01 // WHO AM I?`
 
 ```bash
-$ whoami
-
-DevDC9012
-
-$ cat about.txt
+┌──(DevDC9012㉿github)-[~]
+└─$ whoami
 
 Computer Science Student
 Aspiring Software Developer
-Curious Mind | Lifelong Learner
-Building projects and exploring technology.
+Curious Developer | Lifelong Learner
 ```
 
-Hey! I'm a Computer Science student passionate about technology, programming, and building things that solve problems.
+Hey there! 👋
 
-I'm currently focused on strengthening my programming fundamentals, exploring software development, and turning what I learn into practical projects.
+I'm a Computer Science student exploring the world of software development.
 
-I believe in learning by building, experimenting, and breaking things along the way.
+I enjoy learning how things work, experimenting with technologies, and turning ideas into practical projects.
 
-**My philosophy:** Learn something. Build something. Improve something.
+I'm currently working on strengthening my programming fundamentals and developing the skills needed to become a better software engineer.
+
+- 🎓 Computer Science Student
+- 💻 Interested in software development
+- 🐍 Currently exploring Python
+- 🔧 Learning Git and GitHub
+- 🚀 Building projects and improving every day
+- 🎯 Goal: Become a skilled developer and land an internship
+
+**My mindset:** Build. Break. Learn. Repeat.
 
 ---
 
-## `./current_status.sh` ⚡
+## `02 // CURRENT OPERATIONS`
 
 ```yaml
-currently:
-  learning: Python & Software Development
-  exploring: Backend Development
-  practicing: Git & GitHub
-  building: Personal Projects
+user: DevDC9012
 
-goals:
-  - Become a better problem solver
-  - Build meaningful projects
+current_focus:
+  - Python programming
+  - Software development fundamentals
+  - Git and GitHub
+  - Building practical projects
+
+exploring:
+  - Backend development
+  - APIs
+  - Networking
+  - Open source
+
+mission:
+  - Improve problem-solving skills
+  - Build a strong project portfolio
   - Contribute to open source
-  - Land a software development internship
+  - Secure a software development internship
 
-mindset: "Consistency > Motivation"
-status: "Always Learning..."
+status: "LEARNING_IN_PROGRESS..."
 ```
 
 ---
 
-## `tech_stack/` 🛠️
+## `03 // TECH ARSENAL`
 
-**Languages**
+\<div align="center">
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" />
-\</p>
+**LANGUAGES**
 
-**Tools & Platforms**
+\<img src="[https://skillicons.dev/icons?i=python,js,html,css](https://skillicons.dev/icons?i=python,js,html,css)" alt="Programming languages" />
 
-\<p>
-&#x20; \<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" />
-\</p>
+\<br/>\<br/>
 
-*Currently expanding my toolkit as I explore new technologies.*
+**TOOLS & TECHNOLOGIES**
+
+\<img src="[https://skillicons.dev/icons?i=git,github,vscode,linux](https://skillicons.dev/icons?i=git,github,vscode,linux)" alt="Developer tools" />
+
+\</div>
 
 ---
 
-## `featured_projects/` 🚀
+## `04 // FEATURED PROJECTS`
 
-A few things I'm working on and learning through.
+\<div align="center">
 
-\<table>
-\<tr>
-\<td width="50%">
+\<a href="[https://github.com/DevDC9012?tab=repositories](https://github.com/DevDC9012?tab=repositories)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=DevDC9012&repo=REPLACE_WITH_TETRIS_REPO&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/pin/?username=DevDC9012\&repo=REPLACE_WITH_TETRIS_REPO\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" alt="Tetris project" /> \</a>
 
-### 🧩 Tetris in Python
+\<a href="[https://github.com/DevDC9012?tab=repositories](https://github.com/DevDC9012?tab=repositories)"> \<img src="[https://github-readme-stats.vercel.app/api/pin/?username=DevDC9012&repo=REPLACE_WITH_P2P_REPO&theme=chartreuse-dark&hide_border=true&bg_color=0D1117](https://github-readme-stats.vercel.app/api/pin/?username=DevDC9012\&repo=REPLACE_WITH_P2P_REPO\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117)" alt="P2P project" /> \</a>
 
-A classic game recreated using Python.
+\</div>
 
-**Exploring:**
+### 🧩 Tetris — Python
 
-- Game logic
-- Object-oriented programming
-- Collision detection
-- Version control
+A classic Tetris game built as a learning project.
 
-[Explore my repositories →](https://github.com/DevDC9012?tab=repositories)
-
-\</td>
-\<td width="50%">
+**Concepts explored:** Game logic, collision detection, Python fundamentals and object-oriented programming.
 
 ### 🔗 P2P File Sharing
 
-A peer-to-peer file sharing application.
+A peer-to-peer file-sharing application focused on learning networking and secure file transfers.
 
-**Exploring:**
+**Concepts explored:** Networking, authentication, encryption and file transfer.
 
-- Networking
-- Authentication
-- Encryption
-- Client-server concepts
-
-[Explore my repositories →](https://github.com/DevDC9012?tab=repositories)
-
-\</td>
-\</tr>
-\</table>
-
-> More projects coming soon. This section will grow as I build and ship more.
+> Replace the two repository placeholders in the image URLs once you publish the corresponding projects.
 
 ---
 
-## `github_stats/` 📊
+## `05 // GITHUB ANALYTICS`
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=DevDC9012&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=DevDC9012\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117\&title_color=39FF14\&icon_color=39FF14\&text_color=FFFFFF\&rank_icon=github)" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api?username=DevDC9012&show_icons=true&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&icon_color=39FF14&text_color=FFFFFF&rank_icon=github](https://github-readme-stats.vercel.app/api?username=DevDC9012\&show_icons=true\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117\&title_color=39FF14\&icon_color=39FF14\&text_color=FFFFFF\&rank_icon=github)" />
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DevDC9012&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=DevDC9012\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117\&title_color=39FF14\&text_color=FFFFFF)" />
+\<img height="180" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=DevDC9012&layout=compact&theme=chartreuse-dark&hide_border=true&bg_color=0D1117&title_color=39FF14&text_color=FFFFFF](https://github-readme-stats.vercel.app/api/top-langs/?username=DevDC9012\&layout=compact\&theme=chartreuse-dark\&hide_border=true\&bg_color=0D1117\&title_color=39FF14\&text_color=FFFFFF)" />
 
 \<br/>
 
-\<img width="70%" src="[https://streak-stats.demolab.com?user=DevDC9012&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14](https://streak-stats.demolab.com?user=DevDC9012\&theme=chartreuse-dark\&hide_border=true\&background=0D1117\&ring=39FF14\&fire=39FF14\&currStreakLabel=39FF14)" />
-
-\<br/>
-
-\<img width="95%" src="[https://github-readme-activity-graph.vercel.app/graph?username=DevDC9012&bg_color=0D1117&color=39FF14&line=00C853&point=FFFFFF&area=true&hide_border=true&custom_title=Contribution%20Activity](https://github-readme-activity-graph.vercel.app/graph?username=DevDC9012\&bg_color=0D1117\&color=39FF14\&line=00C853\&point=FFFFFF\&area=true\&hide_border=true\&custom_title=Contribution%20Activity)" />
+\<img width="75%" src="[https://streak-stats.demolab.com?user=DevDC9012&theme=chartreuse-dark&hide_border=true&background=0D1117&ring=39FF14&fire=39FF14&currStreakLabel=39FF14](https://streak-stats.demolab.com?user=DevDC9012\&theme=chartreuse-dark\&hide_border=true\&background=0D1117\&ring=39FF14\&fire=39FF14\&currStreakLabel=39FF14)" />
 
 \</div>
 
 ---
 
-## `achievements/` 🏆
+## `06 // CONTRIBUTION ACTIVITY`
 
 \<div align="center">
 
-\<img src="[https://github-profile-trophy.vercel.app/?username=DevDC9012&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=DevDC9012\&theme=matrix\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)" width="95%" />
+\<img src="[https://github-readme-activity-graph.vercel.app/graph?username=DevDC9012&bg_color=0D1117&color=39FF14&line=00C853&point=FFFFFF&area=true&hide_border=true](https://github-readme-activity-graph.vercel.app/graph?username=DevDC9012\&bg_color=0D1117\&color=39FF14\&line=00C853\&point=FFFFFF\&area=true\&hide_border=true)" width="100%" />
 
 \</div>
 
 ---
 
-## `contribution_graph/` 🐍
+## `07 // ACHIEVEMENTS`
 
 \<div align="center">
 
-**Watch my contributions come to life!**
-
-\<picture>
-&#x20; \<source media="(prefers-color-scheme: dark)" srcset="[https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake-dark.svg)" />
-&#x20; \<source media="(prefers-color-scheme: light)" srcset="[https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake.svg)" />
-&#x20; \<img alt="GitHub contribution snake animation" src="[https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake.svg](https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake.svg)" width="100%" />
-\</picture>
+\<img src="[https://github-profile-trophy.vercel.app/?username=DevDC9012&theme=matrix&no-frame=true&no-bg=true&margin-w=8&column=4](https://github-profile-trophy.vercel.app/?username=DevDC9012\&theme=matrix\&no-frame=true\&no-bg=true\&margin-w=8\&column=4)" width="100%" />
 
 \</div>
 
 ---
 
-## `connect.sh` 🌐
+## `08 // CONTRIBUTION SNAKE`
 
 \<div align="center">
 
-I'm always open to connecting with fellow developers, learning new things, and collaborating on interesting projects.
+\<img src="[https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake-dark.svg](https://raw.githubusercontent.com/DevDC9012/output/github-contribution-grid-snake-dark.svg)" width="100%" alt="Animated contribution snake" />
+
+\</div>
+
+---
+
+## `09 // CONNECT WITH ME`
+
+\<div align="center">
 
 \<a href="[https://github.com/DevDC9012](https://github.com/DevDC9012)">
-&#x20; \<img src="[https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge&logo=github](https://img.shields.io/badge/GitHub-Follow_Me-181717?style=for-the-badge\&logo=github)" />
+\<img src="[https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GitHub-181717?style=for-the-badge\&logo=github\&logoColor=white)" />
 \</a>
 
 \<br/>\<br/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=rect&height=2&color=39FF14](https://capsule-render.vercel.app/api?type=rect\&height=2\&color=39FF14)" width="65%" />
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:020617,50:064E3B,100:020617&height=120&section=footer&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:020617,50:064E3B,100:020617\&height=120\&section=footer\&animation=fadeIn)" width="100%" />
 
-**"The best way to learn is to build."**
+**Thanks for visiting my profile!**
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:003B24,100:0D1117&height=100&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:003B24,100:0D1117\&height=100\&section=footer)" width="100%" />
+`while(alive) { learn(); build(); improve(); }`
 
 \</div>
-
-\<!-- End of README.md -->
